@@ -64,11 +64,11 @@ The purpose of ToyTopia is to create a user-friendly and engaging platform that:
 
 ---
 
-**NPM packages used**:
-- react, react-dom, react-router-dom
-- firebase
-- react-toastify
-- daisyui + tailwindcss (or plain CSS alternative)
-- react icon
+**How to run**:
+- git clone my repo
+- set .env
+- npm install
+- npm run dev
+
 
 
