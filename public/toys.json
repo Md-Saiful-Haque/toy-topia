@@ -1,0 +1,197 @@
+[
+    {
+        "toyId": 1,
+        "toyName": "Lego Classic Bricks",
+        "sellerName": "Toys R Us Local",
+        "sellerEmail": "contact@toysruslocal.com",
+        "price": 49.99,
+        "rating": 4.7,
+        "availableQuantity": 75,
+        "description": "A timeless set of colorful Lego bricks that encourages creativity.",
+        "pictureURL": "https://i.pinimg.com/1200x/4d/d0/86/4dd086465cbdf4b88e765b0bfe317124.jpg",
+        "subCategory": "Building Blocks"
+    },
+    {
+        "toyId": 2,
+        "toyName": "Wooden Train Set",
+        "sellerName": "Local Tracks",
+        "sellerEmail": "info@localtracks.com",
+        "price": 29.99,
+        "rating": 4.5,
+        "availableQuantity": 30,
+        "description": "Classic wooden train set for imaginative play.",
+        "pictureURL": "https://i.pinimg.com/1200x/63/f1/e6/63f1e6632224abaf8de791c0507028eb.jpg",
+        "subCategory": "Vehicles"
+    },
+    {
+        "toyId": 3,
+        "toyName": "Plush Teddy Bear",
+        "sellerName": "Cuddle Corner",
+        "sellerEmail": "hello@cuddlecorner.com",
+        "price": 19.99,
+        "rating": 4.9,
+        "availableQuantity": 120,
+        "description": "Soft plush bear for bedtime hugs.",
+        "pictureURL": "https://i.pinimg.com/1200x/4e/0c/d5/4e0cd5c5eb66b3b65a8b09a92c118687.jpg",
+        "subCategory": "Plush"
+    },
+    {
+        "toyId": 4,
+        "toyName": "Remote Control Car",
+        "sellerName": "Speedy Toys",
+        "sellerEmail": "sales@speedytoys.com",
+        "price": 39.99,
+        "rating": 4.3,
+        "availableQuantity": 45,
+        "description": "Fast RC car for outdoor play.",
+        "pictureURL": "https://i.pinimg.com/736x/c1/cf/64/c1cf641b1e3816aa7fdb3fc941e8f3ab.jpg",
+        "subCategory": "Vehicles"
+    },
+    {
+        "toyId": 5,
+        "toyName": "Art & Craft Kit",
+        "sellerName": "Creative Kids",
+        "sellerEmail": "support@creativekids.com",
+        "price": 24.99,
+        "rating": 4.6,
+        "availableQuantity": 50,
+        "description": "Everything a child needs to make fun crafts.",
+        "pictureURL": "https://i.pinimg.com/1200x/44/11/1f/44111fe847a17cadf999bd4b8f2cb28a.jpg",
+        "subCategory": "Arts"
+    },
+    {
+        "toyId": 6,
+        "toyName": "Puzzle 500 Pieces",
+        "sellerName": "Puzzle House",
+        "sellerEmail": "puzzles@puzzlehouse.com",
+        "price": 14.99,
+        "rating": 4.4,
+        "availableQuantity": 200,
+        "description": "Challenging 500 piece puzzle for family time.",
+        "pictureURL": "https://i.pinimg.com/1200x/b3/f2/3d/b3f23d7242b48fb0e7e432e9db6e58c4.jpg",
+        "subCategory": "Puzzles"
+    }
+]
+
+// [
+//   {
+//     "name": "Tomato",
+//     "type": "Vegetable",
+//     "pricePerUnit": 55,
+//     "unit": "kg",
+//     "quantity": 400,
+//     "description": "Fresh organic tomatoes",
+//     "location": "Bogura",
+//     "image": "https://i.pinimg.com/736x/85/3b/cf/853bcf10fbd5446b4809c2812356b57e.jpg"
+//   },
+//   {
+//     "name": "Potato",
+//     "type": "Vegetable",
+//     "pricePerUnit": 30,
+//     "unit": "kg",
+//     "quantity": 600,
+//     "description": "Premium quality potatoes",
+//     "location": "Rangpur",
+//     "image": "https://i.pinimg.com/736x/de/3f/89/de3f894a554f71b0806b8eaab5e95239.jpg"
+//   },
+//   {
+//     "name": "Rice (Miniket)",
+//     "type": "Grain",
+//     "pricePerUnit": 70,
+//     "unit": "kg",
+//     "quantity": 1200,
+//     "description": "Fine quality Miniket rice",
+//     "location": "Dinajpur",
+//     "image": "https://i.pinimg.com/1200x/69/96/00/699600b313bd13cd3b4988ffc88cb854.jpg"
+//   },
+//   {
+//     "name": "Onion",
+//     "type": "Vegetable",
+//     "pricePerUnit": 90,
+//     "unit": "kg",
+//     "quantity": 300,
+//     "description": "Locally grown onions",
+//     "location": "Pabna",
+//     "image": "https://i.pinimg.com/1200x/de/a7/0b/dea70b316d94311c901a32c4fa341365.jpg"
+//   },
+//   {
+//     "name": "Garlic",
+//     "type": "Vegetable",
+//     "pricePerUnit": 150,
+//     "unit": "kg",
+//     "quantity": 150,
+//     "description": "Local organic garlic",
+//     "location": "Rajshahi",
+//     "image": "https://i.pinimg.com/1200x/02/db/82/02db8209a8c6a815a764b0712c3bc4b7.jpg"
+//   },
+//   {
+//     "name": "Wheat",
+//     "type": "Grain",
+//     "pricePerUnit": 40,
+//     "unit": "kg",
+//     "quantity": 1800,
+//     "description": "High quality wheat grain",
+//     "location": "Kushtia",
+//     "image": "https://i.pinimg.com/736x/bc/74/f3/bc74f3d4aef5625ede01a77f43b93685.jpg"
+//   },
+//   {
+//     "name": "Green Chilli",
+//     "type": "Vegetable",
+//     "pricePerUnit": 120,
+//     "unit": "kg",
+//     "quantity": 90,
+//     "description": "Fresh spicy green chillies",
+//     "location": "Bogura",
+//     "image": "https://i.pinimg.com/736x/c6/4f/e8/c64fe8d0e57e204aee5b762dd5156f4d.jpg"
+//   },
+//   {
+//     "name": "Cucumber",
+//     "type": "Vegetable",
+//     "pricePerUnit": 45,
+//     "unit": "kg",
+//     "quantity": 200,
+//     "description": "Farm fresh cucumbers",
+//     "location": "Sylhet",
+//     "image": "https://i.pinimg.com/736x/be/59/4c/be594c454fa561b57f79462b679575ae.jpg"
+//   },
+//   {
+//     "name": "Cabbage",
+//     "type": "Vegetable",
+//     "pricePerUnit": 35,
+//     "unit": "kg",
+//     "quantity": 500,
+//     "description": "Fresh green cabbage",
+//     "location": "Jessore",
+//     "image": "https://i.pinimg.com/1200x/62/3f/67/623f67ee174b32e3cc9c85d4b76d2256.jpg"
+//   },
+//   {
+//     "name": "Eggplant",
+//     "type": "Vegetable",
+//     "pricePerUnit": 60,
+//     "unit": "kg",
+//     "quantity": 250,
+//     "description": "Organic brinjal",
+//     "location": "Rajshahi",
+//     "image": "https://i.pinimg.com/1200x/76/52/4a/76524a35e65b914f943d03636c9f438e.jpg"
+//   },
+//   {
+//     "name": "Carrot",
+//     "type": "Vegetable",
+//     "pricePerUnit": 50,
+//     "unit": "kg",
+//     "quantity": 350,
+//     "description": "Sweet fresh carrots",
+//     "location": "Mymensingh",
+//     "image": "https://i.pinimg.com/736x/c5/a3/ae/c5a3ae99cda5ec558539711f66f05eda.jpg"
+//   },
+//   {
+//     "name": "Mango",
+//     "type": "Fruit",
+//     "pricePerUnit": 120,
+//     "unit": "kg",
+//     "quantity": 800,
+//     "description": "Famous Rajshahi mangoes",
+//     "location": "Rajshahi",
+//     "image": "https://i.pinimg.com/736x/98/f9/e1/98f9e1963ba110327d6ec2e063ef2018.jpg"
+//   }
+// ]
